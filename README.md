@@ -1,7 +1,5 @@
 # BeHappyBot
 
-<img src="https://img.shields.io/badge/status-Complete-green.svg" alt="Status: Complete"/>
-
 A simple, expandable Python IRC bot.
 
 Written to be simple, yet powerful, BeHappyBot can dynamically load modules written in Python. These modules have exposure to the full power of the IRC protocol, as well as of the bot itself, but use just enough abstraction to allow for quick and painless development.
